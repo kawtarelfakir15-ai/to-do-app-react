@@ -1,0 +1,24 @@
+# Dépendances
+node_modules/
+
+# Variables d'environnement (SÉCURITÉ !!!)
+.env
+.env.local
+.env.production
+
+# Fichiers uploadés (avatars Multer)
+uploads/
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Éditeur / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
